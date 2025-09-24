@@ -1,0 +1,5 @@
+DirectoryIndex index.php index.html index.htm index2.html
+
+ErrorDocument 403 https://errors.infinityfree.net/errors/403/
+ErrorDocument 404 "<H1>Page not found</H1>"
+ErrorDocument 500 https://errors.infinityfree.net/errors/500/
